@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.equipo.eventos.ArtesaniasController">
+
+    <top>
+        <VBox>
+            <MenuBar>
+                <Menu text="Catálogo">
+                    <MenuItem text="Productos" onAction="#catalogo"/>
+                    <MenuItem text="Nuevo producto" onAction="#nuevo"/>
+                </Menu>
+                <Menu text="Ventas">
+                    <MenuItem text="Nueva venta" onAction="#ventas"/>
+                    <MenuItem text="Historial" onAction="#ventas"/>
+                </Menu>
+                <Menu text="Ayuda">
+                    <MenuItem text="Acerca de" onAction="#ayuda"/>
+                </Menu>
+            </MenuBar>
+
+            <ToolBar>
+                <Button text="Nuevo" onAction="#nuevo"/>
+                <Button text="Guardar" onAction="#guardar"/>
+                <Button text="Buscar" onAction="#buscar"/>
+            </ToolBar>
+
+            <Label text="TIENDA DE ARTESANÍAS NICARAGÜENSES"
+                   style="-fx-font-size:22px;-fx-font-weight:bold;">
+                <VBox.margin><Insets top="15" right="20" bottom="10" left="20"/></VBox.margin>
+            </Label>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaArtesanias">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="130"/>
+                <TableColumn fx:id="colNombre" text="Producto" prefWidth="300"/>
+                <TableColumn fx:id="colPrecio" text="Precio (C$)" prefWidth="170"/>
+                <TableColumn fx:id="colCategoria" text="Categoría" prefWidth="200"/>
+            </columns>
+            <BorderPane.margin><Insets top="10" right="20" bottom="10" left="20"/></BorderPane.margin>
+        </TableView>
+    </center>
+
+    <bottom>
+        <Label fx:id="lblEstado" text="Seleccione una opción."
+               style="-fx-font-size:14px;">
+            <BorderPane.margin><Insets top="10" right="20" bottom="15" left="20"/></BorderPane.margin>
+        </Label>
+    </bottom>
+</BorderPane>
