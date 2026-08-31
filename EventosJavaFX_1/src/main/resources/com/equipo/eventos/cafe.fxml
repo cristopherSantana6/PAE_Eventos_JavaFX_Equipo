@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.equipo.eventos.CafeController">
+    <top><Label text="RECEPCIÓN DE CAFÉ" style="-fx-font-size:24px;-fx-font-weight:bold;" BorderPane.alignment="CENTER">
+        <BorderPane.margin><Insets top="20" bottom="20"/></BorderPane.margin>
+    </Label></top>
+    <center><TableView fx:id="tablaLotes">
+        <columns>
+            <TableColumn fx:id="colCodigo" text="Código" prefWidth="150"/>
+            <TableColumn fx:id="colProductor" text="Productor" prefWidth="250"/>
+            <TableColumn fx:id="colPeso" text="Peso (kg)" prefWidth="180"/>
+            <TableColumn fx:id="colCalidad" text="Calidad" prefWidth="180"/>
+        </columns>
+        <BorderPane.margin><Insets top="10" right="20" bottom="20" left="20"/></BorderPane.margin>
+    </TableView></center>
+    <bottom><Label text="Clic: detalles • Clic derecho: editar o eliminar" BorderPane.alignment="CENTER">
+        <BorderPane.margin><Insets bottom="15"/></BorderPane.margin>
+    </Label></bottom>
+</BorderPane>

@@ -1,7 +1,6 @@
 package com.equipo.eventos;
 
 public class Producto {
-
     private final String codigo;
     private final String nombre;
     private final double precio;
@@ -14,19 +13,8 @@ public class Producto {
         this.cantidad = cantidad;
     }
 
-    public String getCodigo() {
-        return codigo;
-    }
-
-    public String getNombre() {
-        return nombre;
-    }
-
-    public double getPrecio() {
-        return precio;
-    }
-
-    public int getCantidad() {
-        return cantidad;
-    }
+    public String getCodigo() { return codigo; }
+    public String getNombre() { return nombre; }
+    public double getPrecio() { return precio; }
+    public int getCantidad() { return cantidad; }
 }
